@@ -1,0 +1,17 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run PDF RAG",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/index.js",
+      "args": ["${workspaceFolder}/uploads/your-document.pdf"],
+      "env": {
+        "ANTHROPIC_API_KEY": "your_api_key_here"
+      },
+      "console": "integratedTerminal",
+      "runtimeArgs": ["--experimental-vm-modules"]
+    }
+  ]
+}
